@@ -1,0 +1,17 @@
+destination,budget_room,mid_room,rich_room,budget_food,mid_food,rich_food,budget_local,mid_local,rich_local,activity,room_reference
+Goa,2200,5000,12000,350,850,2200,180,450,1200,350,https://goa-tourism.com/wp-content/uploads/2020/06/GTDC-RESIDENCIES-TARIFF-CARD-2026.pdf
+Jaipur,1400,3300,5700,300,750,1800,150,350,1000,450,https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=JaipurKhasaKhotiRSHCL
+Kerala,1800,4500,11000,300,800,2000,180,450,1200,400,https://www.ktdc.com/
+Manali,1600,4000,9500,300,750,1900,180,450,1300,350,https://hptdchotelbooking.hp.gov.in/PublicPages/PubHome.aspx
+Mumbai,2200,5500,14000,350,900,2400,180,500,1500,450,https://www.mtdc.co/stays
+Bali,1800,4500,12000,600,1500,3500,250,650,1700,650,https://www.indonesia.travel/gb/en/destinations/bali
+Dubai,4500,9500,24000,1200,2800,6000,450,850,2200,1200,https://www.visitdubai.com/en
+Singapore,6000,12000,26000,1500,3200,6500,400,850,2200,1300,https://www.visitsingapore.com/
+Agra,1300,3200,8500,280,700,1700,150,350,1000,500,https://www.incredibleindia.gov.in/en/uttar-pradesh/agra
+Varanasi,1300,3200,8000,280,700,1700,150,350,1000,350,https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi
+Udaipur,1600,3800,10000,300,750,1900,150,400,1100,500,https://rtdc.tourism.rajasthan.gov.in/
+Leh,1800,4500,10000,350,850,2100,200,500,1300,350,https://www.incredibleindia.gov.in/en/ladakh/leh
+Amritsar,1500,3500,8500,300,750,1800,150,350,1000,300,https://www.incredibleindia.gov.in/en/punjab/amritsar
+Rishikesh,1300,3300,8000,300,700,1700,150,350,1000,350,https://www.incredibleindia.gov.in/en/uttarakhand/rishikesh
+Darjeeling,1600,3800,9000,300,750,1800,180,450,1200,350,https://www.incredibleindia.gov.in/en/west-bengal/darjeeling
+Mysuru,1400,3300,8000,280,700,1700,150,350,1000,350,https://www.incredibleindia.gov.in/en/karnataka/mysore

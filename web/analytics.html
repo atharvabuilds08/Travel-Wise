@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26382c">
+<title>Analytics Studio · TravelWise</title>
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/analytics.css">
+<script defer src="/assets/plotly.js"></script>
+<script defer src="/assets/analytics.js"></script>
+</head>
+<body class="analytics-body">
+<header class="analytics-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark">✧</span><span>TravelWise<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a href="/">Trip planner ↗</a><span class="active-nav">Analytics studio</span></nav>
+  </div>
+</header>
+<section class="studio-hero">
+  <img src="/assets/forest.jpg" alt="">
+  <div class="wrap studio-copy"><div class="eyebrow light">TRAVELWISE · INSIGHTS</div>
+  <h1>Analytics studio</h1><p>Explore tourism patterns, stays, guest sentiment and demand forecasts.</p></div>
+</section>
+<main class="wrap studio-layout">
+  <aside class="studio-sidebar">
+    <div class="eyebrow dark">EXPLORE ANALYTICS</div>
+    <nav id="sections" aria-label="Analytics sections">
+      <button data-section="trends" class="selected"><span>01</span> Tourism trends</button>
+      <button data-section="hotels"><span>02</span> Hotel value</button>
+      <button data-section="sentiment"><span>03</span> Review sentiment</button>
+      <button data-section="forecast"><span>04</span> Demand forecast</button>
+      <button data-section="revenue"><span>05</span> Revenue scenarios</button>
+      <button data-section="audit"><span>06</span> Data & methodology</button>
+    </nav>
+    <div class="sample-note"><strong>About the data</strong><p>Analytics use synthetic sample datasets for exploration. Trip budgets are calculated separately.</p></div>
+  </aside>
+  <div class="studio-main">
+    <div class="studio-title"><div class="eyebrow dark" id="section-kicker">VISITOR ANALYTICS</div><h2 id="section-title">Tourism trends</h2><p id="section-description"></p></div>
+    <form class="control-panel" id="filters">
+      <div class="control-top"><label>Destination<select id="analytics-destination"></select></label><span class="data-pill">Sample data</span></div>
+      <div id="section-controls"></div>
+      <button class="primary apply" type="submit">Apply filters <span>→</span></button>
+    </form>
+    <div id="analytics-error" role="alert" hidden></div>
+    <div id="analytics-output" aria-live="polite"></div>
+  </div>
+</main>
+<footer>TravelWise · Analytics studio · Sample datasets</footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+name,destination,price_per_night_inr,rating,review_count,distance_to_center_km,star_category,facilities
+Azure Goa Bay Resort,Goa,2400,3.54,1015,11.5,2,Breakfast|Gym|WiFi
+Lotus Goa Palace Inn,Goa,5700,3.92,476,1.4,3,Airport Shuttle|Breakfast|Gym|Parking|Pool|Sea/Scenic View|Spa|WiFi
+Grand Goa Suites,Goa,4600,4.48,1344,6.9,3,Airport Shuttle|Breakfast|Gym|Pool|Room Service|Sea/Scenic View|Spa|WiFi
+Horizon Goa Retreat,Goa,5100,3.84,705,10.2,3,Airport Shuttle|Gym|Restaurant|Sea/Scenic View|Spa|WiFi
+Saffron Goa Boutique Stay,Goa,4800,4.5,344,9.2,4,Airport Shuttle|Breakfast|Pool|Room Service|WiFi
+Emerald Goa Residency,Goa,6800,4.23,370,6.5,4,Airport Shuttle|Parking|Restaurant|Sea/Scenic View|WiFi
+Serene Goa Villas,Goa,3700,4.59,1427,6.8,4,Gym|Parking|Pool|Restaurant|Room Service|Spa|WiFi
+Coral Goa View Hotel,Goa,4700,3.81,1249,8.9,4,Airport Shuttle|Gym|Parking|Pool|Room Service|WiFi
+Royal Goa Plaza,Goa,15100,4.86,1121,3.2,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Breeze Goa Haven,Goa,22500,4.42,89,5.3,5,Airport Shuttle|Breakfast|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Cedar Goa Lodge,Goa,16600,4.02,1052,10.6,5,Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Velvet Goa Grandeur,Goa,2600,3.42,690,6.8,2,Airport Shuttle|Parking|WiFi
+Lotus Jaipur Bay Resort,Jaipur,2100,4.22,518,5.3,2,Parking|Restaurant|WiFi
+Grand Jaipur Palace Inn,Jaipur,5900,4.32,1093,9.1,3,Airport Shuttle|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Horizon Jaipur Suites,Jaipur,5100,4.09,803,2.1,3,Breakfast|Gym|Parking|Restaurant|Sea/Scenic View|Spa|WiFi
+Saffron Jaipur Retreat,Jaipur,4100,4.7,884,0.7,3,Gym|Parking|Pool|Restaurant|Sea/Scenic View|WiFi
+Emerald Jaipur Boutique Stay,Jaipur,6500,3.93,1426,4.6,4,Parking|Pool|Restaurant|Room Service|WiFi
+Serene Jaipur Residency,Jaipur,3800,4.53,706,10.0,4,Gym|Parking|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Coral Jaipur Villas,Jaipur,4100,4.34,348,1.6,4,Breakfast|Gym|Parking|Restaurant|Room Service|Sea/Scenic View|WiFi
+Royal Jaipur View Hotel,Jaipur,4700,3.89,1345,2.4,4,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|WiFi
+Breeze Jaipur Plaza,Jaipur,19000,4.42,671,8.3,5,Breakfast|Gym|Pool|Restaurant|Room Service|Spa|WiFi
+Cedar Jaipur Haven,Jaipur,19300,4.51,468,0.5,5,Airport Shuttle|Breakfast|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Velvet Jaipur Lodge,Jaipur,24700,3.89,816,7.8,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Azure Jaipur Grandeur,Jaipur,1900,3.62,138,1.3,2,Breakfast|Room Service|WiFi
+Grand Kerala Bay Resort,Kerala,2400,3.91,769,9.2,2,Airport Shuttle|Restaurant|Room Service|WiFi
+Horizon Kerala Palace Inn,Kerala,4400,4.51,1442,10.8,3,Airport Shuttle|Breakfast|Gym|Restaurant|Room Service|Spa|WiFi
+Saffron Kerala Suites,Kerala,3600,4.81,797,1.0,3,Breakfast|Gym|Restaurant|Sea/Scenic View|Spa|WiFi
+Emerald Kerala Retreat,Kerala,6700,3.83,430,1.0,3,Gym|Parking|Pool|Restaurant|Sea/Scenic View|Spa
+Serene Kerala Boutique Stay,Kerala,6300,4.67,1322,7.3,4,Airport Shuttle|Gym|Pool|Room Service|Sea/Scenic View|WiFi
+Coral Kerala Residency,Kerala,4800,4.18,692,0.4,4,Airport Shuttle|Gym|Parking|Room Service|Sea/Scenic View|WiFi
+Royal Kerala Villas,Kerala,4600,4.27,547,9.2,4,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Sea/Scenic View|WiFi
+Breeze Kerala View Hotel,Kerala,4800,4.66,328,2.5,4,Breakfast|Gym|Parking|Pool|Restaurant|Room Service|WiFi
+Cedar Kerala Plaza,Kerala,17900,4.35,1073,9.1,5,Airport Shuttle|Breakfast|Gym|Parking|Restaurant|Sea/Scenic View|WiFi
+Velvet Kerala Haven,Kerala,16400,4.81,377,4.6,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Azure Kerala Lodge,Kerala,18900,3.91,334,10.5,5,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Lotus Kerala Grandeur,Kerala,2200,3.82,1266,9.4,2,Airport Shuttle|Breakfast|Pool|Sea/Scenic View|WiFi
+Horizon Manali Bay Resort,Manali,1700,4.04,570,10.9,2,Airport Shuttle|Parking|WiFi
+Saffron Manali Palace Inn,Manali,3400,3.82,386,1.7,3,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|Sea/Scenic View|Spa|WiFi
+Emerald Manali Suites,Manali,3800,4.15,1318,0.9,3,Airport Shuttle|Breakfast|Gym|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Serene Manali Retreat,Manali,3700,4.11,326,12.5,3,Airport Shuttle|Breakfast|Restaurant|Room Service|WiFi
+Coral Manali Boutique Stay,Manali,5400,4.43,1309,6.8,4,Breakfast|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Royal Manali Residency,Manali,3800,,535,10.2,4,Airport Shuttle|Gym|Parking|Pool|Room Service|Sea/Scenic View|Spa|WiFi
+Breeze Manali Villas,Manali,3600,4.22,80,10.6,4,Breakfast|Gym|Parking|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Cedar Manali View Hotel,Manali,5000,4.56,564,7.9,4,Breakfast|Gym|Parking|Pool|Room Service|Sea/Scenic View|Spa|WiFi
+Velvet Manali Plaza,Manali,13600,4.82,738,6.1,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|WiFi
+Azure Manali Haven,Manali,12700,4.34,876,8.0,5,Airport Shuttle|Gym|Parking|Restaurant|Sea/Scenic View|Spa|WiFi
+Lotus Manali Lodge,Manali,11900,4.09,486,6.7,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Grand Manali Grandeur,Manali,1800,4.07,1103,11.1,2,Parking|Spa|WiFi
+Saffron Mumbai Bay Resort,Mumbai,2700,3.9,570,11.4,2,Pool|Sea/Scenic View|WiFi
+Emerald Mumbai Palace Inn,Mumbai,9300,4.34,797,11.2,3,Breakfast|Gym|Parking|Restaurant|Spa
+Serene Mumbai Suites,Mumbai,6200,4.31,1421,3.0,3,Breakfast|Gym|Parking|Pool|Room Service|Sea/Scenic View|Spa|WiFi
+Coral Mumbai Retreat,Mumbai,6800,4.01,79,4.4,3,Airport Shuttle|Breakfast|Gym|Parking|Pool|Sea/Scenic View|Spa|WiFi
+Royal Mumbai Boutique Stay,Mumbai,6900,4.49,1073,,4,Airport Shuttle|Breakfast|Room Service|Sea/Scenic View|Spa|WiFi
+Breeze Mumbai Residency,Mumbai,7500,4.52,1389,1.9,4,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|WiFi
+Cedar Mumbai Villas,Mumbai,5500,4.68,1200,6.0,4,Breakfast|Gym|Parking|Pool|Restaurant|Room Service|WiFi
+Velvet Mumbai View Hotel,Mumbai,6200,4.13,434,10.4,4,Airport Shuttle|Breakfast|Gym|Parking|WiFi
+Azure Mumbai Plaza,Mumbai,23100,4.57,248,11.3,5,Airport Shuttle|Breakfast|Parking|Pool|Room Service|Sea/Scenic View|WiFi
+Lotus Mumbai Haven,Mumbai,17000,4.79,825,1.9,5,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Grand Mumbai Lodge,Mumbai,20900,3.86,666,1.4,5,Airport Shuttle|Breakfast|Parking|Pool|Room Service|Sea/Scenic View|Spa|WiFi
+Horizon Mumbai Grandeur,Mumbai,3000,4.09,471,9.9,2,Parking|Pool|Room Service|WiFi
+Emerald Bali Bay Resort,Bali,2800,3.74,303,1.7,2,Breakfast|Gym|Restaurant|Spa|WiFi
+Serene Bali Palace Inn,Bali,6300,3.81,1423,11.3,3,Airport Shuttle|Breakfast|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Coral Bali Suites,Bali,4300,4.17,643,1.0,3,Airport Shuttle|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Royal Bali Retreat,Bali,5600,4.64,621,6.0,3,Breakfast|Gym|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Breeze Bali Boutique Stay,Bali,6600,3.98,1260,1.0,4,Airport Shuttle|Breakfast|Gym|Parking|Pool|Sea/Scenic View|WiFi
+Cedar Bali Residency,Bali,8700,4.42,137,1.4,4,Gym|Parking|Pool|Restaurant|Spa|WiFi
+Velvet Bali Villas,Bali,5000,4.55,978,12.2,4,Airport Shuttle|Gym|Pool|Room Service|Sea/Scenic View|WiFi
+Azure Bali View Hotel,Bali,6800,4.47,707,0.5,4,Airport Shuttle|Gym|Parking|Restaurant|Room Service|Spa|WiFi
+Lotus Bali Plaza,Bali,18600,4.51,1274,11.3,5,Airport Shuttle|Gym|Parking|Pool|Restaurant|Sea/Scenic View|Spa|WiFi
+Grand Bali Haven,Bali,18600,4.39,1022,9.0,5,Airport Shuttle|Breakfast|Gym|Parking|Restaurant|Room Service|Sea/Scenic View|WiFi
+Horizon Bali Lodge,Bali,29500,4.57,1061,8.6,5,Airport Shuttle|Breakfast|Gym|Parking|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Saffron Bali Grandeur,Bali,2900,3.98,387,6.9,2,Airport Shuttle|Gym|WiFi
+Serene Dubai Bay Resort,Dubai,4700,3.42,425,10.5,2,Airport Shuttle|Breakfast|Gym|Pool|WiFi
+Coral Dubai Palace Inn,Dubai,11200,4.32,1291,7.9,3,Airport Shuttle|Breakfast|Gym|Parking|Restaurant|Room Service|WiFi
+Royal Dubai Suites,Dubai,6600,4.9,423,7.5,3,Airport Shuttle|Breakfast|Gym|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Breeze Dubai Retreat,Dubai,10400,3.92,1076,10.5,3,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|Sea/Scenic View|Spa|WiFi
+Cedar Dubai Boutique Stay,Dubai,10000,4.43,609,3.0,4,Parking|Restaurant|Room Service|Sea/Scenic View|WiFi
+Velvet Dubai Residency,Dubai,11800,3.93,97,0.9,4,Gym|Parking|Restaurant|Sea/Scenic View|WiFi
+Azure Dubai Villas,Dubai,10100,4.1,813,7.0,4,Airport Shuttle|Gym|Restaurant|Room Service|WiFi
+Lotus Dubai View Hotel,Dubai,12700,4.08,510,5.3,4,Airport Shuttle|Breakfast|Parking|Restaurant|WiFi
+Grand Dubai Plaza,Dubai,39600,4.25,1171,8.9,5,Airport Shuttle|Breakfast|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Horizon Dubai Haven,Dubai,27200,4.28,1379,1.7,5,Airport Shuttle|Breakfast|Gym|Pool|Restaurant|Room Service|WiFi
+Saffron Dubai Lodge,Dubai,28300,4.49,566,2.0,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Emerald Dubai Grandeur,Dubai,4600,3.5,728,3.5,2,Airport Shuttle|Spa|WiFi
+Coral Singapore Bay Resort,Singapore,5400,4.1,1025,2.0,2,Gym|Parking|Pool|Restaurant|WiFi
+Royal Singapore Palace Inn,Singapore,12400,4.63,1436,4.7,3,Airport Shuttle|Breakfast|Gym|Pool|Restaurant|Room Service|Spa|WiFi
+Breeze Singapore Suites,Singapore,11600,4.66,313,5.8,3,Airport Shuttle|Parking|Pool|Sea/Scenic View|WiFi
+Cedar Singapore Retreat,Singapore,15200,4.15,619,8.1,3,Airport Shuttle|Gym|Parking|Room Service|WiFi
+Velvet Singapore Boutique Stay,Singapore,9500,4.17,623,8.2,4,Airport Shuttle|Breakfast|Pool|Restaurant|Spa|WiFi
+Azure Singapore Residency,Singapore,11700,4.19,430,,4,Airport Shuttle|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Lotus Singapore Villas,Singapore,11400,4.55,575,2.3,4,Airport Shuttle|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa
+Grand Singapore View Hotel,Singapore,13700,4.6,479,12.2,4,Airport Shuttle|Breakfast|Room Service|Sea/Scenic View|WiFi
+Horizon Singapore Plaza,Singapore,44000,4.22,1221,10.8,5,Airport Shuttle|Breakfast|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|WiFi
+Saffron Singapore Haven,Singapore,33700,4.81,593,12.3,5,Airport Shuttle|Breakfast|Gym|Parking|Pool|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Emerald Singapore Lodge,Singapore,36100,4.16,1271,4.3,5,Gym|Parking|Restaurant|Room Service|Sea/Scenic View|Spa|WiFi
+Serene Singapore Grandeur,Singapore,5300,3.77,392,3.3,2,Gym|Parking|Restaurant|Spa|WiFi

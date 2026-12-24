@@ -1,0 +1,4 @@
+destination,style,property,room_rate,valid_from,valid_to,source
+Jaipur,Budget,RTDC Hotel Swagatam AC double,1400,2026-04-01,2027-03-31,https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=JaipurSwagatam
+Jaipur,Mid-range,RTDC Khasa Kothi deluxe,3300,2026-10-01,2027-03-31,https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=JaipurKhasaKhotiRSHCL
+Jaipur,Rich,RTDC Khasa Kothi deluxe suite,5700,2026-10-01,2027-03-31,https://rtdc.tourism.rajasthan.gov.in/Client/HotelDetails.aspx?HotelID=JaipurKhasaKhotiRSHCL
